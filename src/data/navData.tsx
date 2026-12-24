@@ -116,6 +116,12 @@ export const businessNavList: navListType = [
                 href: '/content/ai_platform/Re_FIT',
                 href_en: '/en/content/ai_platform/Re_FIT'
             },
+            {
+                id: 'AcuteFIT',
+                en: 'AcuteFIT',
+                href: '/content/ai_platform/AcuteFIT',
+                href_en: '/en/content/ai_platform/AcuteFIT'
+            },
         ]
     },
     {
