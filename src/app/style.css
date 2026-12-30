@@ -655,3 +655,163 @@
         transform: translateY(0px);
     }
 }
+
+/* AI 플랫폼과 CRO 서비스 바로가기. 기존 홈 배너 및 사진을 그대로 사용합니다. */
+.zf-home {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    background: #fff;
+}
+
+.zf-home .landing_top_banner_container {
+    min-height: 610px;
+    background: #244f7f;
+}
+
+.zf-home .landing_top_banner::after {
+    background: linear-gradient(96deg, rgba(9, 37, 78, .64), rgba(14, 42, 76, .28));
+}
+
+.zf-home .top_banner_text_box {
+    padding-top: 50px;
+    left: calc(50% - 585px);
+}
+
+.zf-home .top_banner_title {
+    line-height: 1.28;
+    letter-spacing: -.045em;
+    text-wrap: balance;
+}
+
+.zf-home .top_banner_caption {
+    font-weight: 400;
+    font-size: 22px;
+    margin: 24px 0 0;
+    line-height: 1.65;
+    text-wrap: balance;
+}
+
+.zf-hero-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+.zf-hero-links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 15px;
+    min-width: 196px;
+    padding: 0 25px;
+    min-height: 54px;
+    border: 1px solid #fff;
+    border-radius: 30px;
+    background: #fff;
+    color: #145698;
+    font-size: 17px;
+    font-weight: 700;
+    transition: color .2s, background-color .2s;
+}
+
+.zf-hero-links a + a {
+    color: white;
+    background: rgba(14, 52, 96, .35);
+}
+
+.zf-hero-links a:hover, .zf-hero-links a:focus-visible {
+    background: #006da5;
+    color: #fff;
+}
+
+.zf-hero-links span { font-size: 21px; font-weight: 400; }
+.zf-home .company_sub_title { font-size: 22px; line-height: 1.75; letter-spacing: -.02em; }
+.zf-home .company_link_button_box + li { border-left: 1px solid #ccc; }
+.zf-home .business_card_box { background: rgba(255, 255, 255, .94); }
+.zf-home .business_card_box:hover { background: #126c9f; }
+.zf-home .business_card_text_box { padding: 17px 20px; gap: 6px; }
+.zf-home .business_card_content { font-size: 17px; line-height: 1.46; }
+.zf-home .contact_content { text-align: center; width: 92%; text-wrap: balance; }
+
+.zf-resources {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(1170px, 92%);
+    gap: 6%;
+    padding: 78px 0;
+    scroll-margin-top: 60px;
+}
+
+.zf-resources h2 { text-align: center; margin-bottom: 28px; }
+.zf-resource-list { border-top: 2px solid #1d5ba2; }
+.zf-resource-list li { border-bottom: 1px solid #d9e3eb; }
+.zf-resource-list a {
+    display: grid;
+    grid-template-columns: 132px 1fr auto;
+    align-items: center;
+    gap: 10px;
+    padding: 17px 12px;
+    font-size: 16px;
+    line-height: 1.55;
+    transition: color .2s, background-color .2s;
+}
+
+.zf-resource-list strong { color: #164e85; font-weight: 700; font-size: 19px; }
+.zf-resource-list a span:last-child { color: #097eb6; font-size: 20px; }
+.zf-resource-list a:hover, .zf-resource-list a:focus-visible { color: #15518e; background-color: #f0f9ff; }
+.zf-all-services { display: inline-block; color: #185b98; font-weight: 500; margin-top: 18px; }
+.zf-all-services:hover { text-decoration: underline; }
+
+@media screen and (max-width: 1170px) {
+    .zf-home .landing_top_banner_container { min-height: 500px; height: auto; }
+    .zf-home .landing_top_banner { position: absolute; top: 0; }
+    .zf-home .top_banner_text_box { position: relative; left: auto; width: 90%; padding: 110px 0 90px; }
+    .zf-home .top_banner_title { font-size: clamp(28px, 5.9vw, 50px); }
+    .zf-home .top_banner_caption { font-size: 18px; max-width: 620px; margin: 18px 0 0; }
+    .zf-home .landing_content_wrapper { margin-top: 48px; }
+    .zf-home .landing_company_intro_wrapper { width: min(90%, 800px); }
+    .zf-home .company_sub_title { font-size: 18px; }
+    .zf-home .company_link_button_box + li { border: none; }
+    .zf-home .company_image { height: auto; aspect-ratio: 2 / 1; }
+    .zf-home .business_card_image::after { background: linear-gradient(90deg, #082d55df, #082d552b); }
+    .zf-home .business_card_text_box { justify-content: center; padding: 24px; }
+    .zf-home .business_card_box { width: min(90%, 800px); }
+    .zf-home .business_card_content { max-width: 90%; }
+    .zf-home .landing_business_content, .zf-home .landing_contact_container { background-attachment: scroll; }
+    .zf-resources { width: 90%; padding: 50px 0; gap: 32px; }
+    .zf-resource-list a { grid-template-columns: 115px 1fr auto; padding: 15px 4px; font-size: 15px; }
+    .zf-resource-list strong { font-size: 17px; }
+}
+
+@media screen and (max-width: 900px) {
+    .zf-resources { grid-template-columns: 1fr; gap: 48px; }
+    .zf-resources h2 { margin-bottom: 20px; }
+}
+
+@media screen and (max-width: 600px) {
+    .zf-home .landing_top_banner_container { min-height: 460px; }
+    .zf-home .top_banner_title { font-size: clamp(23px, 7vw, 38px); }
+    .zf-home[lang="en"] .top_banner_title { font-size: clamp(21px, 6.35vw, 35px); }
+    .zf-home .top_banner_caption { max-width: 96%; font-size: 16px; }
+    .zf-hero-links { margin-top: 26px; gap: 8px; }
+    .zf-hero-links a { min-width: 0; min-height: 46px; padding: 0 4vw; column-gap: 2vw; font-size: clamp(13px, 3.65vw, 16px); }
+    .zf-hero-links span { font-size: 16px; }
+    .zf-home .company_sub_title { font-size: 17px; }
+    .zf-home .business_card_title { font-size: 23px; }
+    .zf-home .business_card_content { font-size: 16px; }
+    .zf-home .company_link_button { padding: 16px 20px; }
+    .zf-home .company_link_button_wrapper { gap: 12px; }
+    .zf-resource-list a { grid-template-columns: 1fr auto; row-gap: 3px; padding: 14px 6px; }
+    .zf-resource-list a span:last-child { grid-area: 1 / 2 / 3 / 3; }
+    .zf-resource-list a span:not(:last-child) { grid-column: 1; }
+    .zf-home .contact_content { width: 82%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .zf-home .landing_top_banner, .zf-home .top_banner_title, .zf-home .top_banner_caption,
+    .zf-home .main_header, .zf-home .scroll_guide_text, .zf-home .scroll_guide_arrow_box {
+        animation: none !important;
+        opacity: 1;
+    }
+}
