@@ -1,6 +1,12 @@
+import { publicPages, legacyRedirects } from './public-pages.mjs';
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     reactStrictMode: false,
+    async rewrites() {
+        return { beforeFiles: publicPages, afterFiles: [], fallback: [] };
+    },
+    async redirects() { return legacyRedirects; },
     env: {
         NEXT_PUBLIC_MANAGER_ID: process.env.NEXT_PUBLIC_MANAGER_ID,
         NEXT_PUBLIC_MANAGER_PASSWORD: process.env.NEXT_PUBLIC_MANAGER_PASSWORD,
